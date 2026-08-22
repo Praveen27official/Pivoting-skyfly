@@ -1,2 +1,2 @@
-# Pivoting-skyfly
+# Pivoting-skyf
 ## Model page
